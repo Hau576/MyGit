@@ -1,0 +1,18 @@
+#include<iostream.h>
+int main()
+{
+	int n;
+	cout<<"Nhap so n = ";cin>>n;
+	if (n>=100 && n<=999)
+	{
+	int tram=n/100;
+	int chuc=n%100/10;
+	int donvi=n%10;
+	int tong=tram+chuc+donvi;
+	cout<<"Ket qua : "<<tong;
+	}
+	else
+	cout<<"Moi ban nhap lai!!!";
+	cout<<"\n";
+	return 0;	
+}	
